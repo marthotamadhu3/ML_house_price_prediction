@@ -1,0 +1,16 @@
+# Ignore ML model files
+*.joblib
+*.pkl
+
+# Ignore dataset files
+*.csv
+*.xlsx
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore VS Code workspace settings
+.vscode/
+
+# Ignore Python virtual environments
+venv/
